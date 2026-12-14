@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.24.2
+
+* Fixed a rare case where cleanup could send a newer screenshot to the Recycle Bin.
+* Keeps the screenshot if its Recycle Bin path would be too long.
+* Clears empty recycling folders when it starts watching a folder.
+
 ## 0.24.1
 
 * Shorter, simpler descriptions for every setting. The details are still in the readme

@@ -130,7 +130,11 @@ last half minute as a new screenshot. Files that were already there, and copies 
 older images dragged in or synced from another device, are left alone. A brand new
 file saved or downloaded straight into the folder cannot be told apart from a
 capture, so avoid pointing the folder at a place where downloads land. By default a
-deleted screenshot goes to the Recycle Bin so it can be restored; if you turn that
+deleted screenshot goes to the Recycle Bin. When you restore it, look for its
+own .SnapSentry-recycle folder with an eight-character suffix inside the watched
+folder. A screenshot can also stay there if SnapSentry closes during cleanup
+or the original name is taken when a failed recycle is undone. If the folder and
+filename leave no room for staging, the screenshot stays where it was. If you turn recycling
 off, deletion is permanent. Deleting a screenshot does not remove copies already
 stored in clipboard history, cloud sync, backups, or other programs. Duplicate
 detection keeps only short-lived hashes, not image data. With the notification
